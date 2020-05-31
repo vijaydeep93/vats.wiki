@@ -25,7 +25,7 @@ _________________________
 
 | Page | Link     |
 | :------------- | :------------- |
-| Release Plan       | [click here](https://bitbucket.org/sudofire/nvats/wiki/release-plan)       |
+| Release Plan       | [click here](https://github.com/vijaydeep93/vats/wiki/release-plan)       |
 
 
 _________________________
@@ -36,4 +36,4 @@ _________________________
 
 ### License
 
-This work is licensed under a [GNU GPL v2](https://bitbucket.org/sudofire/nvats/wiki/license.txt)
+This work is licensed under a [GNU GPL v2](https://github.com/vijaydeep93/vats/wiki/license.txt)
